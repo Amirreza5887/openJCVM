@@ -1,0 +1,1 @@
+openjcvm ShortNew.ijc

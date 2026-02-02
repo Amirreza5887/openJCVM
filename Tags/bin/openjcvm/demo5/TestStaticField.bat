@@ -1,0 +1,1 @@
+openjcvm ShortStatic.ijc
